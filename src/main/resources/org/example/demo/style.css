@@ -1,0 +1,296 @@
+/* Палитра приложения: основной фон #FFFFFF, дополнительный #D2F6E7,
+   акцентирование целевого действия #70B2AF, дефицит товара #ff8080. */
+
+.root {
+    -fx-font-family: "Calibri";
+    -fx-font-size: 13px;
+    -fx-background-color: #FFFFFF;
+}
+
+.app-root {
+    -fx-background-color: #FFFFFF;
+}
+
+.app-header {
+    -fx-background-color: #70b2af;
+    -fx-padding: 14 20 14 20;
+    -fx-border-color: transparent transparent transparent #D2F6E7;
+    -fx-border-width: 0 0 0 3;
+}
+
+/* Логотип не искажаем и не перекрашиваем: только сглаживание. */
+.app-logo {
+    -fx-opacity: 1;
+}
+
+.app-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+.app-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.user-name {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+.user-caption {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.user-role {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+    -fx-padding: 2 8 2 8;
+}
+
+.logout-button {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1D3B37;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 14 8 14;
+    -fx-cursor: hand;
+}
+
+.logout-button:hover {
+    -fx-background-color: #EAF9F3;
+}
+
+.status-bar {
+    -fx-padding: 10 20 6 20;
+}
+
+.status-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #1D3B37;
+}
+
+.catalog-list {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent;
+    -fx-padding: 4 20 16 20;
+}
+
+.catalog-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 10 0;
+    -fx-cell-size: 190px;
+}
+
+.catalog-list .list-cell:filled:selected,
+.catalog-list .list-cell:filled:selected:hover {
+    -fx-background-color: #D2F6E7;
+    -fx-background-radius: 12;
+}
+
+.product-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #D2F6E7;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(29, 59, 55, 0.12), 14, 0.10, 0, 3);
+    -fx-cursor: hand;
+}
+
+.product-card:hover {
+    -fx-border-color: #70B2AF;
+    -fx-background-color: #F7FCFA;
+}
+
+/* Товаров не больше трёх пар суммарно по всем размерам. */
+.product-card-scarce {
+    -fx-background-color: #ff8080;
+
+}
+
+.product-image-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+}
+
+.product-image-placeholder {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3F7A73;
+}
+
+.product-category {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+.product-name {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-manufacturer {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-separator {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-composition {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-quantity {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-price-caption {
+    -fx-font-size: 16px;
+    -fx-text-fill: #000000;
+}
+
+.product-price {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-fill: #000000;
+}
+
+.product-price-discount {
+    -fx-strikethrough: true;
+}
+
+.product-final-price {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #C62828;
+}
+
+/* Окно авторизации */
+
+.auth-root {
+    -fx-background-color: #FFFFFF;
+}
+
+.auth-header {
+    -fx-background-color: #70B2AF;
+    -fx-padding: 14 20 14 20;
+}
+
+.auth-header .auth-title {
+    -fx-text-fill: #FFFFFF;
+}
+
+.auth-header .auth-caption {
+    -fx-text-fill: #EAF9F3;
+}
+
+.auth-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D3B37;
+}
+
+.auth-caption {
+    -fx-font-size: 12px;
+    -fx-text-fill: #3F7A73;
+}
+
+.auth-field {
+    -fx-font-size: 13px;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D2F6E7;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+}
+
+.auth-field:focused {
+    -fx-border-color: #70B2AF;
+}
+
+.auth-error {
+    -fx-font-size: 12px;
+    -fx-text-fill: #C62828;
+}
+
+/* Экран заказов */
+
+.orders-pane {
+    -fx-background-color: #FFFFFF;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D3B37;
+}
+
+.section-caption {
+    -fx-font-size: 13px;
+    -fx-text-fill: #3F7A73;
+}
+
+.total-value {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #70B2AF;
+}
+
+.orders-table,
+.orders-table .column-header-background {
+    -fx-background-color: #D2F6E7;
+}
+
+.orders-table {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D2F6E7;
+    -fx-border-width: 2;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.orders-table .column-header,
+.orders-table .filler {
+    -fx-background-color: #D2F6E7;
+    -fx-size: 32px;
+}
+
+.orders-table .column-header .label {
+    -fx-alignment: CENTER_LEFT;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D3B37;
+}
+
+.orders-table .table-cell {
+    -fx-alignment: CENTER_LEFT;
+    -fx-text-fill: #1D3B37;
+    -fx-padding: 6 8 6 8;
+}
+
+.orders-table .table-row-cell:filled:selected,
+.orders-table .table-row-cell:filled:selected:hover {
+    -fx-background-color: #D2F6E7;
+    -fx-text-background-color: #1D3B37;
+}
+
+.orders-table .table-row-cell:filled:hover {
+    -fx-background-color: #D2F6E7;
+}
+
+.split-pane-divider {
+    -fx-background-color: #D2F6E7;
+    -fx-padding: 0 1 0 1;
+}
+
+.separator .line {
+    -fx-border-color: #D2F6E7;
+    -fx-border-width: 1;
+}

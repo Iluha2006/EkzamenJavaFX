@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<VBox prefHeight="620.0" prefWidth="760.0" spacing="12" styleClass="app-root"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.demo.ui.DetailController">
+    <children>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="app-header">
+            <children>
+                <Label styleClass="app-title" text="Карточка товара" />
+            </children>
+            <padding>
+                <Insets bottom="14.0" left="20.0" right="20.0" top="14.0" />
+            </padding>
+        </HBox>
+
+        <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS">
+            <content>
+                <HBox alignment="TOP_LEFT" spacing="20">
+                    <padding>
+                        <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                    </padding>
+                    <children>
+                        <ImageView fx:id="image" fitHeight="260.0" fitWidth="260.0" pickOnBounds="true" preserveRatio="true" />
+
+                        <VBox spacing="8" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label fx:id="name" styleClass="product-name" wrapText="true" />
+                                <Label fx:id="manufacturer" styleClass="product-manufacturer" wrapText="true" />
+                                <Label fx:id="category" styleClass="product-category" wrapText="true" />
+                                <Label fx:id="description" styleClass="product-composition" wrapText="true" />
+                                <Label fx:id="composition" styleClass="product-composition" wrapText="true" />
+                                <Label fx:id="sizes" styleClass="product-quantity" wrapText="true" />
+                                <Label fx:id="quantity" styleClass="product-quantity" wrapText="true" />
+
+                                <HBox alignment="CENTER_LEFT" spacing="10">
+                                    <children>
+                                        <Label styleClass="product-price-caption" text="Цена:" />
+                                        <Text fx:id="price" styleClass="product-price" />
+                                        <Label fx:id="finalPriceDiscount" managed="false" styleClass="product-final-price" visible="false" />
+                                    </children>
+                                </HBox>
+
+                                <Label styleClass="section-title" text="Оформление" />
+                                <HBox alignment="CENTER_LEFT" spacing="10">
+                                    <children>
+                                        <Label text="Размер:" />
+                                        <ComboBox fx:id="sizeBox" prefWidth="260.0" promptText="Выберите размер" />
+                                    </children>
+                                </HBox>
+                                <HBox alignment="CENTER_LEFT" spacing="10">
+                                    <children>
+                                        <Label text="Количество:" />
+                                        <Spinner fx:id="quantitySpinner" editable="true" prefWidth="120.0" />
+                                    </children>
+                                </HBox>
+                                <Label fx:id="availableLabel" styleClass="auth-caption" wrapText="true" />
+                                <Label fx:id="status" styleClass="auth-caption" wrapText="true" />
+
+                                <HBox alignment="CENTER_LEFT" spacing="10">
+                                    <children>
+                                        <Button fx:id="addToOrderButton" onAction="#addToOrder" styleClass="auth-button" text="Добавить в заказ" />
+                                        <Button fx:id="closeButton" onAction="#close" styleClass="logout-button" text="Закрыть" />
+                                    </children>
+                                </HBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </content>
+        </ScrollPane>
+    </children>
+</VBox>
