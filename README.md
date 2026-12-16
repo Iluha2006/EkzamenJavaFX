@@ -69,6 +69,7 @@ src/
       Orders.fxml                  # Экран заказов
       style.css                    # Стили
 ```
+## ER диаграмма
 
 <img width="861" height="857" alt="изображение" src="https://github.com/user-attachments/assets/858b2a63-fd8a-4bef-906f-4e562cb0aefd" />
 
