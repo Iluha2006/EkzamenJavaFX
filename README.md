@@ -70,6 +70,9 @@ src/
       style.css                    # Стили
 ```
 
+<img width="861" height="857" alt="изображение" src="https://github.com/user-attachments/assets/858b2a63-fd8a-4bef-906f-4e562cb0aefd" />
+
+
 ## Требования
 
 - JDK 21+
